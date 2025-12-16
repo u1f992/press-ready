@@ -1,0 +1,14 @@
+
+        File has 1 page.
+
+Producer: GPL Ghostscript GIT PRERELEASE 10.01.0
+CreationDate: D:20230222123140Z00'00'
+ModDate: D:20230222123140Z00'00'
+
+Page 1 MediaBox: [0 0 612 792]
+    Page Spot colors: 
+        'MuddyCyan'
+        'MuddyMagenta'
+        'MuddyBlack'
+
+

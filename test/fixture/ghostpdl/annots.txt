@@ -1,0 +1,42 @@
+
+        File has 6 pages
+
+Title: Microsoft Word - Links.doc
+Author: August D. Coby
+Creator: ADOBEPS4.DRV Version 4.24
+Producer: Acrobat Distiller 4.0 for Windows
+CreationDate: D:20000420231130Z
+ModDate: D:20120208094057-08'00'
+
+Page 1 MediaBox: [0 0 612 792] CropBox: [0 0 612 792]    Rotate = 0      Page contains Annotations
+    Fonts used: 
+        IBKJPF+ArialMT                  TrueType        Embedded        No ToUnicode     
+        Arial                           TrueType        Not embedded    No ToUnicode     
+
+
+Page 2 MediaBox: [0 0 612 792] CropBox: [0 0 612 792]    Rotate = 0      Page contains Annotations
+    Fonts used: 
+        ArialMT                         TrueType        Not embedded    No ToUnicode     
+
+
+Page 3 MediaBox: [0 0 612 792] CropBox: [0 0 612 792]    Rotate = 0      Page contains Annotations
+    Fonts used: 
+        JBAHHI+ArialMT                  TrueType        Embedded        No ToUnicode     
+
+
+Page 4 MediaBox: [0 0 612 792] CropBox: [0 0 612 792]    Rotate = 0      Page contains Annotations
+    Fonts used: 
+        JBAHHI+ArialMT                  TrueType        Embedded        No ToUnicode     
+
+
+Page 5 MediaBox: [0 0 612 792] CropBox: [0 0 612 792]    Rotate = 0      Page contains Annotations
+    Fonts used: 
+        JBAHHI+ArialMT                  TrueType        Embedded        No ToUnicode     
+
+
+Page 6 MediaBox: [0 0 612 792] CropBox: [0 0 612 792]    Rotate = 0      Page contains Annotations
+    Fonts used: 
+        Helvetica-Bold                  Type1           Not embedded    No ToUnicode     
+        Helvetica                       Type1           Not embedded    No ToUnicode     
+
+
