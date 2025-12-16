@@ -1,7 +1,7 @@
 .vscode
 /lib
 *.pdf
-!test/fixture/*.pdf
+!test/fixture/**/*.pdf
 *.ps
 
 # Created by https://www.gitignore.io/api/node
